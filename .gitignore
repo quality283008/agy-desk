@@ -1,0 +1,19 @@
+# secrets (never commit)
+*.local.txt
+github-desk/.agents/mcp_config.json
+
+# job artifacts
+*/results/
+*/logs/
+discovery-desk/runs/
+discovery-desk/requests/
+discovery-desk/captures-*/
+instruction-*
+result-*
+*.log
+*.bak*
+probe-*
+launch-*.ps1
+
+# MCP configs contain secrets (PAT / OAuth client secrets)
+*/.agents/mcp_config.json
